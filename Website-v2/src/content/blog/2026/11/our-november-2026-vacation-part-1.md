@@ -30,3 +30,17 @@ I slept really well that night. I think I got about 7 and a half hours of sleep.
 The first breakfast is always bittersweet. I'm always glad to be there enjoying it. It's just that Cherie isn't there to enjoy it with me yet. But it also means that she was arriving today and that we would enjoy breakfast together tomorrow!!! hehehe
 
 After breakfast, I steamed by dapper clothes to get them ready for the weekend. I also did some vlogging. You'll see that in the vlog below...hehehe I also decided to have a light lunch at the Wendy's next to ALO since it was going to be awhile before I would get to enjoy Cherie's dinner that she prepares for our vacations.
+
+There was quite a bit of traffic going into LA this time. I had been scoping out the traffic all morning to time it so I would be at Union Station shortly after 1. Originally, we thought Cherie would arrive around 1:30. That turned out to be the weekday schedule. The weekend schedule would put her there earlier. Not by much though. That wasn't discovered until after I left. But I still made it there just before she did.
+
+It was so wonderful to see her again! I didn't recognize her at first because she had new luggage! But when she waved at me, I knew I was finally home! We loaded up her stuff in the Rex Mobile and then headed back up into Union Station.
+
+The first thing we did was take a look upstairs at the new robot vending machine. That was pretty neat. And the view from up there was amazing. Then we headed down and through the tunnel between the two sides of the station.
+
+I had thought the new art through there was going to be paintings. It turned out to be digitally enhanced photos of sports. I was a bit disappointed in the artwork. Part of it was that I thought it would be paintings instead of photos. The other part was that it wasn't normal photography. It was all doctored up photos. So, I didn't really like it as much as I had hoped.
+
+The Christmas decor in Union Station did not disappoint, however. It was amazing! I especially loved both the tree inside and the tree outside.
+
+We continued our new tradition of Olvera Street. We had our churro, of course. But this time, we also explored the Adobe! Not only is Olvera Street the oldest neighborhood in LA, the Adobe is the oldest structure in LA...hehehe I chose a coffee mug to represent both!
+
+After that, we headed back to the hotel to get ready for Dapper Day Eve at Downtown Disney District. As part of that, I got to enjoy Cherie's dinner...hehehe This time she added shrimp! It was AMAZING!!! I love our traditions. But that one is one of the best of them all. I cherish that meal and feel so blessed.
