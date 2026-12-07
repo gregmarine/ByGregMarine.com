@@ -1,7 +1,7 @@
 ---
 title: Our November 2026 Vacation Part 2
 description: Another Dapper Day in the books! And it was the best one yet!
-date: 2026-11-28T12:30:00-05:00
+date: 2026-11-29T12:30:00-05:00
 tags:
   - California
   - Vacation
